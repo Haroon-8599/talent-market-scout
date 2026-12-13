@@ -1,0 +1,12 @@
+[
+  {
+    "id": "us-senior-ml-engineer",
+    "market": "us",
+    "prompt": "Find Senior Machine Learning Engineers in Austin or remote US with PyTorch, Kubernetes, and LLM deployment experience, targeting $160k-$210k."
+  },
+  {
+    "id": "in-staff-backend-python",
+    "market": "in",
+    "prompt": "Scout Staff Python Backend Engineers in Bengaluru or Hyderabad experienced in FastAPI, distributed systems, and cloud-native architectures."
+  }
+]

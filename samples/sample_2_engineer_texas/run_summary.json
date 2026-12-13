@@ -1,0 +1,140 @@
+{
+  "thread_id": "scout-3d22b6345c224cacb66a2e19c5fd91f5",
+  "execution_status": "completed",
+  "completed_with_limitations": false,
+  "original_request": "Engineer, Texas.",
+  "resolved_role": "Software Engineer",
+  "resolved_location": "Texas",
+  "geographic_scope": "state",
+  "country": "us",
+  "currency": "USD",
+  "clarification_attempts": 1,
+  "questions_asked": [
+    {
+      "id": "role_specialization",
+      "question": "Which specific role or engineering/domain specialization should we target (e.g., Software Engineer, Data Engineer, DevOps Engineer, Data Analyst)?",
+      "reason": "Clarifies the functional discipline so title matching and salary benchmarks stay accurate.",
+      "suggested_options": [
+        "Software Engineer",
+        "Backend Engineer",
+        "Data Engineer",
+        "DevOps Engineer"
+      ],
+      "conflict_field": null,
+      "request_value": null,
+      "filter_value": null
+    },
+    {
+      "id": "seniority",
+      "question": "Optional: Is there a target seniority level (e.g., Junior, Mid-level, Senior, Staff), or should all levels be included?",
+      "reason": "Helps narrow title variants and compensation bands if you have a target level.",
+      "suggested_options": [
+        "All levels",
+        "Mid-level",
+        "Senior",
+        "Staff / Lead"
+      ],
+      "conflict_field": null,
+      "request_value": null,
+      "filter_value": null
+    }
+  ],
+  "answers_given": [
+    {
+      "role_specialization": "Software Engineer",
+      "seniority": "Mid-level"
+    }
+  ],
+  "search_parameters": {
+    "canonical_role": "Software Engineer",
+    "relevant_title_variants": [
+      "Software Engineer",
+      "Software Developer",
+      "Application Engineer",
+      "Full Stack Developer",
+      "Back End Engineer"
+    ],
+    "location": "Texas",
+    "country": "us",
+    "geographic_scope": "state",
+    "seniority": "Mid-level",
+    "work_mode": null,
+    "date_range_days": 30,
+    "target_posting_count": 40,
+    "minimum_relevant_posting_threshold": 15,
+    "max_search_retries": 2,
+    "currency": "USD",
+    "search_assumptions": [
+      "Search scope is strictly limited to Texas, United States.",
+      "Target currency is USD for any salary-related filtering.",
+      "Seniority defaults to mid-level based on the request.",
+      "Work mode is left open to capture remote, hybrid, and onsite listings in Texas.",
+      "Applied configurable engineering defaults: target_posting_count=40, minimum_relevant_posting_threshold=15, date_range_days=30, max_search_retries=2."
+    ]
+  },
+  "executed_queries": [
+    {
+      "job_title": "Software Engineer",
+      "location": "Texas",
+      "country": "us",
+      "page": 1,
+      "results_per_page": 40,
+      "max_days_old": 30
+    },
+    {
+      "job_title": "Software Developer",
+      "location": "Texas",
+      "country": "us",
+      "page": 1,
+      "results_per_page": 40,
+      "max_days_old": 30
+    }
+  ],
+  "evidence_counts": {
+    "provider_reported_total": 4048,
+    "raw_fetched_postings": 80,
+    "duplicates_removed": 1,
+    "unique_postings": 79,
+    "irrelevant_removed": 64,
+    "relevant_postings": 15,
+    "analyzed_postings": 15,
+    "disclosed_salary_count": 2,
+    "valid_salary_sample_count": 2
+  },
+  "search_retries": 1,
+  "search_termination_reason": "minimum_threshold_met",
+  "assumptions": [
+    "Inferred compensation currency USD from market 'us'.",
+    "Search scope is strictly limited to Texas, United States.",
+    "Target currency is USD for any salary-related filtering.",
+    "Seniority defaults to mid-level based on the request.",
+    "Work mode is left open to capture remote, hybrid, and onsite listings in Texas.",
+    "Applied configurable engineering defaults: target_posting_count=40, minimum_relevant_posting_threshold=15, date_range_days=30, max_search_retries=2.",
+    "Retry 1 (broadening titles): Relevant postings (7) are below threshold (15). Query alternative equivalent job titles from relevant_title_variants and drop overly restrictive modifiers, while preserving country, location, seniority, and work_mode.",
+    "All valid salaries are normalized to an annual period in the target currency.",
+    "Conversion factors applied strictly from known provider period metadata: annual=1x, monthly=12x (12 months/year), weekly=52x (52 weeks/year), hourly=2080x (40 hours/week * 52 weeks/year).",
+    "When both salary_min and salary_max exist, the representative value is the midpoint (min + max) / 2; single-bound postings use the reported bound. Percentiles use NumPy linear interpolation.",
+    "Provider-predicted salaries (salary_is_predicted=1), unknown-provenance salaries, invalid bounds, and missing salaries are excluded from primary disclosed-salary statistics.",
+    "Salary disclosure rate measures explicitly employer-disclosed salaries across relevant postings independently of currency conversion eligibility."
+  ],
+  "limitations": [
+    "Excluded 13 provider-predicted salary record(s) from primary disclosed compensation statistics.",
+    "Only 2 valid employer-disclosed USD sample(s) found (< 5 application minimum); observed median is for reference only and no salary band recommendation is generated."
+  ],
+  "warnings": [
+    "Excluded 13 provider-predicted salary record(s) from primary disclosed compensation statistics.",
+    "Only 2 valid employer-disclosed USD sample(s) found (< 5 application minimum); observed median is for reference only and no salary band recommendation is generated."
+  ],
+  "quota_usage": {
+    "budget_limit": 25,
+    "requests_used": 2,
+    "remaining_budget": 23,
+    "rate_limit_hits": 0,
+    "errors_recorded": 0,
+    "duplicate_queries_blocked": 0
+  },
+  "expected_behavior": "Ambiguous request triggers LangGraph interrupt(), pauses, and resumes on the same thread_id.",
+  "initial_interrupt_thread_id": "scout-3d22b6345c224cacb66a2e19c5fd91f5",
+  "resumed_thread_id": "scout-3d22b6345c224cacb66a2e19c5fd91f5",
+  "same_thread_preserved": true
+}

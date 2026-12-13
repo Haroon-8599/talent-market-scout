@@ -1,0 +1,92 @@
+{
+  "thread_id": "scout-41fda0ec034248c19e292aa7155e630e",
+  "execution_status": "completed",
+  "completed_with_limitations": false,
+  "original_request": "Data Analyst, Bangalore.",
+  "resolved_role": "Data Analyst",
+  "resolved_location": "Bangalore",
+  "geographic_scope": "city",
+  "country": "in",
+  "currency": "INR",
+  "clarification_attempts": 0,
+  "questions_asked": [],
+  "answers_given": [],
+  "search_parameters": {
+    "canonical_role": "Data Analyst",
+    "relevant_title_variants": [
+      "Data Analyst",
+      "Business Data Analyst",
+      "Junior Data Analyst",
+      "Senior Data Analyst",
+      "BI Analyst"
+    ],
+    "location": "Bangalore",
+    "country": "in",
+    "geographic_scope": "city",
+    "seniority": null,
+    "work_mode": null,
+    "date_range_days": 30,
+    "target_posting_count": 40,
+    "minimum_relevant_posting_threshold": 15,
+    "max_search_retries": 2,
+    "currency": "INR",
+    "search_assumptions": [
+      "Market scope is strictly Bangalore, India (country code: in).",
+      "Currency is set to INR based on the location market.",
+      "Seniority is open across all levels as no specific experience tier was requested.",
+      "Work mode is open across remote, hybrid, and onsite options.",
+      "Applied configurable engineering defaults: target_posting_count=40, minimum_relevant_posting_threshold=15, date_range_days=30, max_search_retries=2."
+    ]
+  },
+  "executed_queries": [
+    {
+      "job_title": "Data Analyst",
+      "location": "Bangalore",
+      "country": "in",
+      "page": 1,
+      "results_per_page": 40,
+      "max_days_old": 30
+    }
+  ],
+  "evidence_counts": {
+    "provider_reported_total": 199,
+    "raw_fetched_postings": 40,
+    "duplicates_removed": 0,
+    "unique_postings": 40,
+    "irrelevant_removed": 0,
+    "relevant_postings": 40,
+    "analyzed_postings": 40,
+    "disclosed_salary_count": 5,
+    "valid_salary_sample_count": 5
+  },
+  "search_retries": 0,
+  "search_termination_reason": "target_reached",
+  "assumptions": [
+    "Inferred compensation currency INR from market 'in'.",
+    "Market scope is strictly Bangalore, India (country code: in).",
+    "Currency is set to INR based on the location market.",
+    "Seniority is open across all levels as no specific experience tier was requested.",
+    "Work mode is open across remote, hybrid, and onsite options.",
+    "Applied configurable engineering defaults: target_posting_count=40, minimum_relevant_posting_threshold=15, date_range_days=30, max_search_retries=2.",
+    "All valid salaries are normalized to an annual period in the target currency.",
+    "Conversion factors applied strictly from known provider period metadata: annual=1x, monthly=12x (12 months/year), weekly=52x (52 weeks/year), hourly=2080x (40 hours/week * 52 weeks/year).",
+    "When both salary_min and salary_max exist, the representative value is the midpoint (min + max) / 2; single-bound postings use the reported bound. Percentiles use NumPy linear interpolation.",
+    "Provider-predicted salaries (salary_is_predicted=1), unknown-provenance salaries, invalid bounds, and missing salaries are excluded from primary disclosed-salary statistics.",
+    "Salary disclosure rate measures explicitly employer-disclosed salaries across relevant postings independently of currency conversion eligibility."
+  ],
+  "limitations": [
+    "Five disclosed samples represent the minimum application threshold to report percentiles, not statistical market representativeness."
+  ],
+  "warnings": [
+    "Five disclosed samples represent the minimum application threshold to report percentiles, not statistical market representativeness."
+  ],
+  "quota_usage": {
+    "budget_limit": 25,
+    "requests_used": 1,
+    "remaining_budget": 24,
+    "rate_limit_hits": 0,
+    "errors_recorded": 0,
+    "duplicate_queries_blocked": 0
+  },
+  "expected_behavior": "Clear hiring request skips clarification interrupt cleanly."
+}

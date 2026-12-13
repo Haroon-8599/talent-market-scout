@@ -1,0 +1,621 @@
+{
+  "summary": "This is a competitive software engineer market in Texas with 15 relevant postings retrieved from 4048 provider-reported totals across 11 unique employers. Job postings reflect demand signals only; candidate supply and actual time-to-hire cannot be measured from postings alone.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "Out of 4048 provider-reported total postings, 15 relevant postings were analyzed across 11 unique employers.",
+      "confidence": "Low",
+      "evidence_count": 15,
+      "denominator_count": 15,
+      "example_posting_ids": [
+        "5965013914",
+        "5968003958",
+        "5975947797"
+      ],
+      "supporting_posting_ids": [
+        "5975947797",
+        "5989969751",
+        "5989970167",
+        "5998828794",
+        "5994772531",
+        "5992672821",
+        "5965013914",
+        "5978715858",
+        "5984593432",
+        "5998545427",
+        "5979085961",
+        "5983157226",
+        "5968003958",
+        "5977493084",
+        "5982794323"
+      ],
+      "caveat": "Retrieved and analyzed posting counts represent a subset and do not reflect the total market."
+    },
+    {
+      "category": "compensation",
+      "finding": "Only 2 valid employer-disclosed salaries were found, resulting in a limited sample size.",
+      "confidence": "Low",
+      "evidence_count": 2,
+      "denominator_count": 15,
+      "example_posting_ids": [
+        "5975947797",
+        "5984593432"
+      ],
+      "supporting_posting_ids": [
+        "5975947797",
+        "5984593432"
+      ],
+      "caveat": "Salary recommendations are unavailable due to insufficient disclosed salary data."
+    },
+    {
+      "category": "skills",
+      "finding": "DevOps is mentioned in 4 analyzed job postings.",
+      "confidence": "Low",
+      "evidence_count": 4,
+      "denominator_count": 15,
+      "example_posting_ids": [
+        "5978715858",
+        "5979085961",
+        "5982794323"
+      ],
+      "supporting_posting_ids": [
+        "5978715858",
+        "5979085961",
+        "5982794323",
+        "5983157226"
+      ],
+      "caveat": "Postings reflect demand signals only and do not measure candidate supply."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": "Unavailable — limited sample (2 valid disclosed USD posting(s); minimum 5 required). Observed median USD 113,750 is shown for reference only.",
+    "top_skills_to_lead": [
+      "DevOps",
+      "Machine Learning",
+      "JavaScript",
+      "Angular",
+      "Babel",
+      "C",
+      "C#",
+      "CAD/CAM"
+    ]
+  },
+  "hiring_outlook": {
+    "category": "Competitive",
+    "one_line_reason": "Provisional Competitive demand profile: only 15 relevant postings across 11 employers were retrieved, which is too sparse to infer low competition.",
+    "uncertainty": "Demand-side heuristic based solely on active job postings; candidate supply, interview funnels, and actual time-to-hire are unmeasured.",
+    "is_provisional": false
+  },
+  "run_notes": {
+    "original_request": "Engineer, Texas.",
+    "questions_asked": [
+      "Which specific role or engineering/domain specialization should we target (e.g., Software Engineer, Data Engineer, DevOps Engineer, Data Analyst)?",
+      "Optional: Is there a target seniority level (e.g., Junior, Mid-level, Senior, Staff), or should all levels be included?"
+    ],
+    "answers_given": [
+      {
+        "role_specialization": "Software Engineer",
+        "seniority": "Mid-level"
+      }
+    ],
+    "search_queries": [
+      {
+        "attempt": 0,
+        "arguments": {
+          "job_title": "Software Engineer",
+          "location": "Texas",
+          "country": "us",
+          "page": 1,
+          "results_per_page": 40,
+          "max_days_old": 30
+        },
+        "total_available": 3995,
+        "fetched_count": 40
+      },
+      {
+        "attempt": 1,
+        "arguments": {
+          "job_title": "Software Developer",
+          "location": "Texas",
+          "country": "us",
+          "page": 1,
+          "results_per_page": 40,
+          "max_days_old": 30
+        },
+        "total_available": 4048,
+        "fetched_count": 40
+      }
+    ],
+    "search_retries": 1,
+    "search_termination_reason": "minimum_threshold_met",
+    "postings_analysed": 15,
+    "salary_sample_count": 2,
+    "assumptions": [
+      "Inferred compensation currency USD from market 'us'.",
+      "Search scope is strictly limited to Texas, United States.",
+      "Target currency is USD for any salary-related filtering.",
+      "Seniority defaults to mid-level based on the request.",
+      "Work mode is left open to capture remote, hybrid, and onsite listings in Texas.",
+      "Applied configurable engineering defaults: target_posting_count=40, minimum_relevant_posting_threshold=15, date_range_days=30, max_search_retries=2.",
+      "Retry 1 (broadening titles): Relevant postings (7) are below threshold (15). Query alternative equivalent job titles from relevant_title_variants and drop overly restrictive modifiers, while preserving country, location, seniority, and work_mode.",
+      "All valid salaries are normalized to an annual period in the target currency.",
+      "Conversion factors applied strictly from known provider period metadata: annual=1x, monthly=12x (12 months/year), weekly=52x (52 weeks/year), hourly=2080x (40 hours/week * 52 weeks/year).",
+      "When both salary_min and salary_max exist, the representative value is the midpoint (min + max) / 2; single-bound postings use the reported bound. Percentiles use NumPy linear interpolation.",
+      "Provider-predicted salaries (salary_is_predicted=1), unknown-provenance salaries, invalid bounds, and missing salaries are excluded from primary disclosed-salary statistics.",
+      "Salary disclosure rate measures explicitly employer-disclosed salaries across relevant postings independently of currency conversion eligibility.",
+      "High confidence: >=50 supporting postings with strong coverage (>=80% batch success; >=30% salary disclosure & >=20 valid disclosed salaries for compensation).",
+      "Medium confidence: 20-49 supporting postings or >=50 postings with partial coverage/salary-disclosure limits.",
+      "Low confidence: <20 supporting postings or severe coverage gaps (disclosure <15%, valid salary n<20, batch success <50%).",
+      "Overall confidence never reads High when compensation confidence is Low; inspect dimension badges separately.",
+      "Confidence ratings indicate application evidence quality, not statistical probabilities."
+    ],
+    "api_errors": [],
+    "data_limitations": [
+      "Excluded 13 provider-predicted salary record(s) from primary disclosed compensation statistics.",
+      "Only 2 valid employer-disclosed USD sample(s) found (< 5 application minimum); observed median is for reference only and no salary band recommendation is generated."
+    ]
+  },
+  "evidence_registry": [
+    {
+      "posting_id": "5975947797",
+      "title": "Software Engineer",
+      "employer": "Jobot",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5975947797?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+      "posting_date": "2026-11-23T03:56:45Z",
+      "salary_min": 120000.0,
+      "salary_max": 150000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "explicit",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "TypeScript"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5989969751",
+      "title": "Software Engineer",
+      "employer": "Actalent",
+      "location": "Richardson, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5989969751?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=7522CB0DBD7D6B07E2416DC50E9E22C7F7FDC0A0",
+      "posting_date": "2026-12-04T15:14:43Z",
+      "salary_min": 99906.93,
+      "salary_max": 99906.93,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "C",
+        "Linux",
+        "PCI Express"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5989970167",
+      "title": "Software Engineer",
+      "employer": "Judge Group, Inc.",
+      "location": "Irving, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5989970167?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=10A2E6C3AB0F1E3E8474374F42EC187C74FE81EE",
+      "posting_date": "2026-12-04T15:15:06Z",
+      "salary_min": 116843.59,
+      "salary_max": 116843.59,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "JavaScript",
+        "Babel",
+        "CSS3",
+        "Flux",
+        "Git",
+        "HTML5",
+        "NPM",
+        "React",
+        "Redux",
+        "Webpack"
+      ],
+      "required_skills": [
+        "React.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Git",
+        "Webpack",
+        "Babel",
+        "NPM"
+      ],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5998828794",
+      "title": "Software Engineer",
+      "employer": "Judge Group, Inc.",
+      "location": "Fort Worth, Tarrant County",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5998828794?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=94C65FF69F609C78EC31D7B1F4F914E446DB4CCE",
+      "posting_date": "2026-12-10T21:42:31Z",
+      "salary_min": 254390.25,
+      "salary_max": 254390.25,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "no_explicit_skills_detected",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5994772531",
+      "title": "Architect Software Engineer",
+      "employer": "Housecall Pro",
+      "location": "Highland Park, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5994772531?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=1154D31C6BB683EB5C1BD2810D4DBBAD0F5B44F0",
+      "posting_date": "2026-12-08T11:16:10Z",
+      "salary_min": 189513.58,
+      "salary_max": 189513.58,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": "full_time",
+      "source_provider": "adzuna",
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "no_explicit_skills_detected",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5992672821",
+      "title": "3D Software Engineer",
+      "employer": "Peterson Technology Partners",
+      "location": "Plano, Collin County",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5992672821?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=BEC4434FE265580E2A254113D7D7FE687B2662B4",
+      "posting_date": "2026-12-06T15:25:08Z",
+      "salary_min": 152143.3,
+      "salary_max": 152143.3,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "CAD/CAM"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5965013914",
+      "title": "Software Engineer (Starship)",
+      "employer": "SpaceX",
+      "location": "Texas, US",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5965013914?se=eBNJkPH28RGSCe0hnxOY1A&utm_medium=api&utm_source=8ffbad5e&v=F6DAF363E47FA15C7D353E5A3D83E5306E3FF36A",
+      "posting_date": "2026-11-13T17:45:19Z",
+      "salary_min": 135363.45,
+      "salary_max": 135363.45,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "no_explicit_skills_detected",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5978715858",
+      "title": "Full Stack Software Developer (part-time work from home) - AI Trainer",
+      "employer": "DataAnnotation",
+      "location": "Irving, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5978715858?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=A75449570A5DC340B1AC868CB4F8E411ADF3C3B2",
+      "posting_date": "2026-11-25T13:03:38Z",
+      "salary_min": 81460.52,
+      "salary_max": 81460.52,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "DevOps",
+        "Machine Learning"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5984593432",
+      "title": "Software Developer (Training Program)",
+      "employer": "Year Up United",
+      "location": "Highland Park, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5984593432?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=EA794779DDA5BE9AC291A8421C695DF3F8044DEE",
+      "posting_date": "2026-12-01T07:44:40Z",
+      "salary_min": 75000.0,
+      "salary_max": 110000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "explicit",
+      "employment_type": "contract",
+      "source_provider": "adzuna",
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "no_explicit_skills_detected",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5998545427",
+      "title": "Software Developers",
+      "employer": "RiseIT Solutions",
+      "location": "Addison, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5998545427?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=63F51F3E046375CC79EE4D37BEF98AF8C906B725",
+      "posting_date": "2026-12-10T17:39:12Z",
+      "salary_min": 96632.29,
+      "salary_max": 96632.29,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "Angular",
+        "GIT/Bitbucket"
+      ],
+      "required_skills": [
+        "Angular",
+        "GIT/Bitbucket"
+      ],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5979085961",
+      "title": "Full Stack Software Developer (part-time work from home) - AI Trainer",
+      "employer": "DataAnnotation",
+      "location": "Mesquite, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5979085961?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=DD81970755AF8DA78CD602BD37D04492EFC30434",
+      "posting_date": "2026-11-25T23:38:23Z",
+      "salary_min": 81721.57,
+      "salary_max": 81721.57,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "DevOps",
+        "Machine Learning"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5983157226",
+      "title": "Full Stack Software Developer (part-time work from home) - AI Trainer",
+      "employer": "DataAnnotation",
+      "location": "Addison, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5983157226?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=A8B4B1D2C8A8BC312373FF4DAB1F9D94EA872853",
+      "posting_date": "2026-11-30T01:39:13Z",
+      "salary_min": 81246.62,
+      "salary_max": 81246.62,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "DevOps",
+        "Machine Learning"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5968003958",
+      "title": "Software Development Engineer in Test",
+      "employer": "Photon",
+      "location": "Highland Park, Dallas",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5968003958?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=88D217BEA3F7DBF26A089C15CF9E7BFFA36B1661",
+      "posting_date": "2026-11-16T12:07:45Z",
+      "salary_min": 118471.91,
+      "salary_max": 118471.91,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "no_explicit_skills_detected",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5977493084",
+      "title": "Software Development Engineer in Test (SDET)",
+      "employer": "TATA Consultancy Services Limited",
+      "location": "Plano, Collin County",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5977493084?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=46FE31CD3DF561F5AC6F27C13DC524D73C4BE8BB",
+      "posting_date": "2026-11-24T14:17:55Z",
+      "salary_min": 93452.05,
+      "salary_max": 93452.05,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "JavaScript",
+        "C#",
+        "Java",
+        "JUnit",
+        "Python",
+        "REST APIs",
+        "Selenium",
+        "TestNG"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    },
+    {
+      "posting_id": "5982794323",
+      "title": "Full Stack Software Developer (part-time work from home) - AI Trainer",
+      "employer": "DataAnnotation",
+      "location": "San Antonio, Bexar County",
+      "country": "us",
+      "source_url": "https://www.adzuna.com/land/ad/5982794323?se=eJEOk_H28RGtX7yeciEipw&utm_medium=api&utm_source=8ffbad5e&v=554C9965ADC207706101A73DB40E893E439FEA61",
+      "posting_date": "2026-11-29T13:14:56Z",
+      "salary_min": 77606.62,
+      "salary_max": 77606.62,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "salary_prediction_status": "predicted",
+      "employment_type": null,
+      "source_provider": "adzuna",
+      "extracted_skills": [
+        "DevOps",
+        "Machine Learning"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "skill_coverage_status": "skills_extracted",
+      "truncation_suspected": true,
+      "relevance_attributes": {
+        "role": "matched",
+        "location": "matched",
+        "seniority": "unknown",
+        "work_mode": "not_applicable"
+      }
+    }
+  ]
+}

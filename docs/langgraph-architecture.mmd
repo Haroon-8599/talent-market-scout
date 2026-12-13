@@ -1,0 +1,54 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake_hiring_request(intake_hiring_request)
+	validate_request(validate_request)
+	human_clarification(human_clarification)
+	merge_user_answers(merge_user_answers)
+	generate_search_plan(generate_search_plan)
+	review_search_plan(review_search_plan)
+	validate_search_plan(validate_search_plan)
+	search_agent(search_agent)
+	execute_jobs_api_tool(execute_jobs_api_tool)
+	normalize_and_deduplicate(normalize_and_deduplicate)
+	filter_relevant_postings(filter_relevant_postings)
+	broaden_search(broaden_search)
+	prepare_analysis_batches(prepare_analysis_batches)
+	analyze_postings(analyze_postings)
+	merge_and_calculate_metrics(merge_and_calculate_metrics)
+	generate_structured_market_brief(generate_structured_market_brief)
+	validate_and_export(validate_and_export)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake_hiring_request;
+	analyze_postings --> merge_and_calculate_metrics;
+	broaden_search --> search_agent;
+	execute_jobs_api_tool --> search_agent;
+	filter_relevant_postings -. &nbsp;broaden&nbsp; .-> broaden_search;
+	filter_relevant_postings -. &nbsp;batch&nbsp; .-> prepare_analysis_batches;
+	generate_search_plan -. &nbsp;end_terminal&nbsp; .-> __end__;
+	generate_search_plan -. &nbsp;review&nbsp; .-> review_search_plan;
+	generate_search_plan -. &nbsp;validate_plan&nbsp; .-> validate_search_plan;
+	generate_structured_market_brief --> validate_and_export;
+	human_clarification -. &nbsp;end_terminal&nbsp; .-> __end__;
+	human_clarification -. &nbsp;merge&nbsp; .-> merge_user_answers;
+	intake_hiring_request --> validate_request;
+	merge_and_calculate_metrics --> generate_structured_market_brief;
+	merge_user_answers --> validate_request;
+	normalize_and_deduplicate --> filter_relevant_postings;
+	prepare_analysis_batches --> analyze_postings;
+	review_search_plan --> validate_search_plan;
+	search_agent -. &nbsp;tools&nbsp; .-> execute_jobs_api_tool;
+	search_agent -. &nbsp;normalize&nbsp; .-> normalize_and_deduplicate;
+	validate_request -. &nbsp;end_terminal&nbsp; .-> __end__;
+	validate_request -. &nbsp;plan&nbsp; .-> generate_search_plan;
+	validate_request -. &nbsp;clarify&nbsp; .-> human_clarification;
+	validate_search_plan -. &nbsp;end_terminal&nbsp; .-> __end__;
+	validate_search_plan -. &nbsp;search&nbsp; .-> search_agent;
+	validate_and_export --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
